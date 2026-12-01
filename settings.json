@@ -30,7 +30,7 @@
   "prefer_media_type_key_2" : [ "0", "1", "2", "3", "4", "10" ],
   "dns_key" : 2,
   "show_media_info" : true,
-  "sync_last_push_hash" : "a7e115783907e258fd37cfe2d3d4fce059de3798bb898ecc80b8c74c239bf2ab",
+  "sync_last_push_hash" : "861a0411c37e865008ffd2b248fe8fc6968e2199c4f779149c04494544a0ef30",
   "double_tap_enabled_key" : false,
   "pip_enabled_key" : true,
   "app_locale" : "vi",
