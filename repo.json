@@ -1,0 +1,8 @@
+{
+  "name": "Bản sao lưu plugin của Lagbao94",
+  "description": "Sao lưu bằng CsBackup",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https:\/\/raw.githubusercontent.com\/Lagbao94\/Cloudstream\/main\/plugins.json"
+  ]
+}
