@@ -25,7 +25,7 @@
   "player_resize_enabled_key" : true,
   "auto_download_plugins_key2" : 0,
   "prefer_media_type_key_2" : [ "0", "1", "2", "4", "10" ],
-  "sync_last_push_hash" : "50f8ef9d51ef548990deb13cb6a716041ee163442a2a7957821189512c9f633a",
+  "sync_last_push_hash" : "723cf8a3eee239f46a9b1aaae3116fc6782816d22bfe0495c9273f523a7584a8",
   "double_tap_enabled_key" : false,
   "pip_enabled_key" : true,
   "playback_speed_enabled_key" : false,
